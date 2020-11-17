@@ -2,7 +2,7 @@ Welcome to the QuickCapture-Testing wiki!
 
 ## QuickCapture designer QA site
 1. Go to https://www.arcgis.com/apps/quickcapture
-2. Sign in to ArcGIS Online with your arcgis account.
+2. Sign in to ArcGIS Online with your own arcgis account.
 3. Once signed in, change the URL to https://qaext.arcgis.com/apps/quickcapture/projects in your browser. 
 4. Refresh the page.
 5. If prompt with the Esri Shield page, use `sharing`| `ago.test` to sign in.
